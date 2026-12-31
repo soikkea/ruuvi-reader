@@ -1,0 +1,28 @@
+[package]
+name = "ruuvi-reader"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bluer = { version = "0.17.4", features = ["bluetoothd"] }
+futures = "0.3.34"
+jiff = "1.1.1"
+tokio = "1.55.1"
+
+[lints.clippy]
+pedantic = { level = "deny", priority = -1 }   # UM, ACTUALLY
+nursery = { level = "deny", priority = -1 }    # BETA LINTS
+# DENY PANICS
+unwrap_used = "deny"
+expect_used = "deny"
+indexing_slicing = "deny"
+arithmetic_side_effects = "deny"
+unreachable = "deny"
+unimplemented = "deny"
+unchecked_time_subtraction = "deny"
+todo = "deny"
+string_slice = "deny"
+panic_in_result_fn = "deny"
+panic = "deny"
+exit = "deny"
+as_conversions = "deny"
